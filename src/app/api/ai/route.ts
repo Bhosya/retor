@@ -15,7 +15,7 @@ const NIM_BASE = "https://integrate.api.nvidia.com/v1";
 const NIM_DEFAULT_MODEL = "meta/llama-3.1-8b-instruct";
 
 export type ProviderChoice = "auto" | "ollama" | "openrouter" | "openai" | "nim";
-const OR_HEADERS = { "HTTP-Referer": "https://bespoke.app", "X-Title": "Bespoke" };
+const OR_HEADERS = { "HTTP-Referer": "https://retor.app", "X-Title": "Retor" };
 const OPENROUTER_FALLBACKS = [
   "google/gemma-4-31b-it:free",
   "google/gemma-4-26b-a4b-it:free",

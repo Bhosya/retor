@@ -111,7 +111,7 @@ export function Interview() {
         r.onerror = reject;
         r.readAsDataURL(file);
       });
-      sessionStorage.setItem(`bespoke:srcfile:${resumeId}`, JSON.stringify({ name: file.name, url: dataUrl }));
+      sessionStorage.setItem(`retor:srcfile:${resumeId}`, JSON.stringify({ name: file.name, url: dataUrl }));
     } catch {
       /* quota or read error: skip, the resume still opens */
     }
@@ -152,7 +152,7 @@ export function Interview() {
   useEffect(() => {
     if (params.get("from") !== "scan") return;
     try {
-      const raw = sessionStorage.getItem("bespoke:scan-seed");
+      const raw = sessionStorage.getItem("retor:scan-seed");
       if (!raw) return;
       const seed = JSON.parse(raw) as { text?: string; jd?: string };
       // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -161,7 +161,7 @@ export function Interview() {
         setSeededJd(seed.jd);
         setJobDescription(seed.jd);
       }
-      sessionStorage.removeItem("bespoke:scan-seed");
+      sessionStorage.removeItem("retor:scan-seed");
     } catch {}
   }, [params]);
 

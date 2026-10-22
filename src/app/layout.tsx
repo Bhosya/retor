@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 const fontVars = [jakarta, figtree, sora, dmSans, jetbrains, geistMono].map((f) => f.variable).join(" ");
 
 export const metadata: Metadata = {
-  title: { default: "Bespoke", template: "%s | Bespoke" },
+  title: { default: "Retor", template: "%s | Retor" },
   description:
     "An AI resume builder that interviews you, drafts a parser-safe resume, lets you edit it live, tailors it to any posting, and scans it against a job like an ATS.",
 };
@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 };
 
 // Set the saved theme before paint so there is no flash of the wrong palette.
-const themeBoot = `try{var t=localStorage.getItem("bespoke:theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
+const themeBoot = `try{var t=localStorage.getItem("retor:theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -133,7 +133,7 @@ export function Scanner() {
   // Rebuild an uploaded resume from scratch: seed the import flow with its text and the posting.
   const rebuildFromScan = () => {
     try {
-      sessionStorage.setItem("bespoke:scan-seed", JSON.stringify({ text: resumeText, jd }));
+      sessionStorage.setItem("retor:scan-seed", JSON.stringify({ text: resumeText, jd }));
     } catch {}
     router.push("/new?mode=import&from=scan");
   };

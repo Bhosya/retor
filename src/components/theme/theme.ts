@@ -3,7 +3,7 @@
 /** Theme control. "system" follows the OS; "light" = Cloud, "dark" = Night Bench.
     The choice lives on <html data-theme> and in localStorage. */
 export type Mode = "light" | "dark" | "system";
-const KEY = "bespoke:theme";
+const KEY = "retor:theme";
 const listeners = new Set<() => void>();
 
 function notify() {

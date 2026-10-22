@@ -14,7 +14,7 @@ export function ScanReport({ result, resumeLabel }: { result: ScanResult; resume
     >
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: `2px solid ${ink}`, paddingBottom: "6pt" }}>
         <h1 style={{ margin: 0, fontSize: "18pt" }}>ATS scan report</h1>
-        <span style={{ fontSize: "9pt", color: muted }}>Bespoke · {date}</span>
+        <span style={{ fontSize: "9pt", color: muted }}>Retor · {date}</span>
       </div>
 
       <div style={{ display: "flex", gap: "24pt", marginTop: "14pt", alignItems: "flex-end" }}>

@@ -13,7 +13,7 @@ export const PROVIDERS: { id: ProviderChoice; label: string; hint: string }[] = 
   { id: "manual", label: "Manual (no key)", hint: "Copy prompt, paste into any AI" },
 ];
 
-const KEY = "bespoke:ai-provider";
+const KEY = "retor:ai-provider";
 const listeners = new Set<() => void>();
 
 function read(): ProviderChoice {
@@ -122,7 +122,7 @@ export const PROVIDER_META: Record<ProviderChoice, ProviderMeta> = {
 
 export type ProviderConfig = { apiKey: string; model: string; baseUrl: string };
 
-const CFG_KEY = "bespoke:ai-config:v1";
+const CFG_KEY = "retor:ai-config:v1";
 const cfgListeners = new Set<() => void>();
 
 function readAll(): Record<string, Partial<ProviderConfig>> {

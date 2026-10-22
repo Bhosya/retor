@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import { emptyApplication, type Application } from "./schema";
 
 /** Job applications, kept in the browser like resumes. Separate key/store. */
-const KEY = "bespoke:applications:v1";
+const KEY = "retor:applications:v1";
 const EMPTY: Application[] = [];
 
 let cache: Application[] | null = null;

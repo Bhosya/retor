@@ -85,7 +85,7 @@ export function Editor({ id }: { id: string }) {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (new URLSearchParams(window.location.search).get("tailor") === "1") setDrawer("tailor");
     try {
-      const raw = sessionStorage.getItem(`bespoke:srcfile:${id}`);
+      const raw = sessionStorage.getItem(`retor:srcfile:${id}`);
       // eslint-disable-next-line react-hooks/set-state-in-effect
       if (raw) setSrcFile(JSON.parse(raw));
     } catch {}

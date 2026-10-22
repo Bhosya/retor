@@ -388,7 +388,7 @@ export function Compare() {
                   <span className="sr-only">Feature</span>
                 </th>
                 <th scope="col" className="bg-accent-soft px-3 py-3.5 sm:px-5 sm:py-4 font-display text-[17px] text-ink">
-                  Bespoke
+                  Retor
                 </th>
                 <th scope="col" className="px-3 py-3.5 sm:px-5 sm:py-4 font-medium text-sub">
                   Typical sites
@@ -532,7 +532,7 @@ export function Footer() {
         <FooterCol
           title="About"
           links={[
-            { href: "https://github.com/Dev-Lune/resume-builder", label: "Source code", external: true },
+            { href: "https://github.com/Bhosya/retor", label: "Source code", external: true },
             { href: "https://devlune.in/privacy", label: "Privacy", external: true },
             { href: "https://devlune.in/terms", label: "Terms", external: true },
             { href: "https://devlune.in/data-deletion", label: "Data policy", external: true },

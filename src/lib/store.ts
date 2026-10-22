@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { emptyResume, normalizeResume, type Resume } from "./schema";
 
-const KEY = "bespoke:resumes:v1";
+const KEY = "retor:resumes:v1";
 const EMPTY: Resume[] = [];
 
 let cache: Resume[] | null = null;
@@ -78,7 +78,7 @@ export function useResumes(): Resume[] {
 
 /* ── Settings: the visitor's own OpenAI key, kept in their browser ── */
 
-const SETTINGS_KEY = "bespoke:settings:v1";
+const SETTINGS_KEY = "retor:settings:v1";
 export type Settings = { openaiKey: string };
 
 export function getSettings(): Settings {

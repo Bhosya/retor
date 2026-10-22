@@ -119,7 +119,7 @@ export function buildDocx(r: Resume): Document {
   }
 
   return new Document({
-    creator: b.name || "Bespoke",
+    creator: b.name || "Retor",
     title: r.title,
     styles: { default: { document: { run: { font: t.font, size: t.body } } } },
     sections: [
